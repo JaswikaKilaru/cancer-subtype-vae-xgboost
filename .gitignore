@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pth
+*.pt
+*.joblib
+*.csv
+*.npy
+*.npz
+
+data/
+models/
+checkpoints/
+results/
+
+.env
